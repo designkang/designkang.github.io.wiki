@@ -2,4 +2,4 @@
 
 woo hoo!
 
-back to home page.
+back to [home](home) page.
